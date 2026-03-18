@@ -1,0 +1,28 @@
+body
+{
+    background-color: blue;
+}
+h1
+{
+text-align: center;
+background-color: red;
+}
+h2
+{
+    font-weight: bold;
+    color: aqua;
+}
+p
+{
+font-family: verdana;
+font-style: italic;
+color: green
+}
+.italique
+{
+    font-style:italic
+}
+.gras
+{
+    font-weight: bold;
+}

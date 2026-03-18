@@ -1,0 +1,19 @@
+<html>
+ <head>
+ <meta charset="UFT-8">
+ <title>page2</title>
+ <link rel="stylesheet" herf="style.css">
+</head>
+<body>
+<h1>Amandine Renard</h1>
+<h2>2ndeB</h2>
+<p class="p1">voici un trompe trompe l'oeil au citron</p>
+<p class="p2"><b>la crème citron a l'interieur ajoute de la douceur au trompe l'oeil</b>
+</b></p>
+<p class="p3"><i>prenez bien en compte ce trompe l'oeil citron qui est aussi exceptionnel</p>
+<img src="trompe l'oeil citron.webp" alt="citron délicieux">
+<br><br>
+<a href="index.html">Retour a la page principal >
+</a>
+</body>
+</html>
